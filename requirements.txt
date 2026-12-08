@@ -1,0 +1,11 @@
+numpy
+pandas
+openpyxl
+scipy
+scikit-learn
+joblib
+librosa
+soundfile
+opencv-python-headless
+faster-whisper
+streamlit>=1.40
